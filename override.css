@@ -1,0 +1,41 @@
+/* Remove all hover effects from project body - Override */
+.project-card:hover .project-body {
+    padding: 25px !important;
+    transform: none !important;
+    transition: none !important;
+}
+
+.project-card:hover .project-body ul li {
+    transform: none !important;
+    opacity: 1 !important;
+    transition: none !important;
+}
+
+.project-card:hover .project-body ul li:nth-child(1),
+.project-card:hover .project-body ul li:nth-child(2),
+.project-card:hover .project-body ul li:nth-child(3) {
+    transition-delay: 0s !important;
+    transform: none !important;
+}
+
+/* Override hover effects on list items */
+.project-body ul li {
+    opacity: 1 !important;
+    transform: none !important;
+    transition: none !important;
+}
+
+/* Override hover effects on project-body */
+.project-body {
+    transition: none !important;
+}
+
+/* Override checkmark icon hover effects */
+.project-body ul li::before {
+    transition: none !important;
+}
+
+.project-card:hover .project-body ul li::before {
+    transform: none !important;
+    transition: none !important;
+} 

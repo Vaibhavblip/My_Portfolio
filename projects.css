@@ -1,0 +1,346 @@
+/* Projects Section Styles */
+.projects-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+    gap: 30px;
+    margin: 50px auto;
+    animation: fadeInUp var(--transition-medium) ease forwards;
+    opacity: 0;
+    animation-delay: 0.2s;
+}
+
+.project-card {
+    position: relative;
+    height: 100%;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: var(--card-shadow);
+    background: var(--card-bg);
+    transition: all 0.4s ease;
+}
+
+.project-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 30px rgba(108, 99, 255, 0.2);
+}
+
+.project-inner {
+    position: relative;
+    height: 100%;
+    padding: 0;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    z-index: 1;
+}
+
+.project-inner::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(135deg, rgba(108, 99, 255, 0.05), rgba(45, 43, 85, 0.05));
+    z-index: -1;
+    opacity: 0;
+    transition: opacity 0.5s ease;
+}
+
+.project-card:hover .project-inner::before {
+    opacity: 1;
+}
+
+.project-header {
+    padding: 25px;
+    border-bottom: 1px solid rgba(108, 99, 255, 0.1);
+    position: relative;
+    overflow: hidden;
+}
+
+.project-header::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 0;
+    height: 3px;
+    background: linear-gradient(90deg, var(--primary-color), var(--secondary-color));
+    transition: width 0.5s ease;
+}
+
+.project-card:hover .project-header::after {
+    width: 100%;
+}
+
+.project-header h3 {
+    font-size: 1.4rem;
+    font-weight: 600;
+    color: var(--primary-color);
+    margin-bottom: 8px;
+    transition: color 0.3s ease;
+}
+
+.project-card:hover .project-header h3 {
+    color: var(--hover-color);
+}
+
+.project-duration {
+    font-size: 0.9rem;
+    color: #000;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    font-weight: 500;
+}
+
+.project-duration::before {
+    content: '\f017';
+    font-family: 'Font Awesome 5 Free';
+    color: var(--primary-color);
+    opacity: 0.7;
+}
+
+.project-body {
+    padding: 25px;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    transition: none;
+}
+
+.project-body ul {
+    list-style: none;
+    padding: 0;
+    margin-bottom: 20px;
+}
+
+.project-body ul li {
+    margin-bottom: 15px;
+    position: relative;
+    padding-left: 20px;
+    font-size: 0.95rem;
+    transition: none;
+    opacity: 1;
+    transform: none;
+}
+
+.project-card:hover .project-body ul li {
+    transform: none;
+    transition: none;
+}
+
+.project-body ul li::before {
+    content: '\f00c';
+    font-family: 'Font Awesome 5 Free';
+    font-weight: 900;
+    color: var(--primary-color);
+    position: absolute;
+    left: 0;
+    transition: none;
+}
+
+.project-card:hover .project-body ul li::before {
+    transform: none;
+    transition: none;
+}
+
+.tech-stack {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: auto;
+    padding-top: 15px;
+}
+
+.tech-stack span {
+    background-color: rgba(108, 99, 255, 0.1);
+    color: var(--primary-color);
+    padding: 6px 14px;
+    border-radius: 30px;
+    font-size: 0.85rem;
+    font-weight: 500;
+    transition: all 0.3s ease;
+    position: relative;
+    overflow: hidden;
+    z-index: 1;
+}
+
+.tech-stack span::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, rgba(108, 99, 255, 0.2), rgba(108, 99, 255, 0.1));
+    z-index: -1;
+    transform: translateX(-100%);
+    transition: transform 0.4s ease;
+}
+
+.project-card:hover .tech-stack span {
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(108, 99, 255, 0.15);
+}
+
+.project-card:hover .tech-stack span::before {
+    transform: translateX(0);
+}
+
+.project-links {
+    position: absolute;
+    bottom: 20px;
+    right: 20px;
+    display: flex;
+    gap: 10px;
+    opacity: 0;
+    transform: translateY(20px);
+    transition: all 0.4s ease;
+    z-index: 5;
+}
+
+.project-card:hover .project-links {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.project-link {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background: var(--primary-color);
+    color: white;
+    box-shadow: 0 4px 10px rgba(108, 99, 255, 0.2);
+    transition: all 0.3s ease;
+}
+
+.project-link:hover {
+    transform: translateY(-3px) scale(1.1);
+    background: var(--hover-color);
+    box-shadow: 0 6px 15px rgba(108, 99, 255, 0.3);
+}
+
+/* Animated border effect */
+.project-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 3px;
+    height: 0;
+    background: linear-gradient(to bottom, var(--primary-color), transparent);
+    transition: height 0.5s ease;
+}
+
+.project-card:hover::before {
+    height: 100%;
+}
+
+.project-card::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    right: 0;
+    width: 3px;
+    height: 0;
+    background: linear-gradient(to top, var(--primary-color), transparent);
+    transition: height 0.5s ease;
+}
+
+.project-card:hover::after {
+    height: 100%;
+}
+
+/* Dark mode adjustments */
+body.dark-theme .project-card {
+    background-color: var(--card-bg);
+}
+
+body.dark-theme .project-header {
+    border-bottom-color: rgba(255, 255, 255, 0.1);
+}
+
+body.dark-theme .project-duration {
+    color: #aaa;
+}
+
+body.dark-theme .tech-stack span {
+    background-color: rgba(108, 99, 255, 0.2);
+    color: #fff;
+}
+
+/* Responsive styles */
+@media screen and (max-width: 992px) {
+    .projects-container {
+        grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+    }
+}
+
+@media screen and (max-width: 768px) {
+    .projects-container {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* --- PROJECT SECTION VISIBILITY FIXES --- */
+
+/* Light Theme: Ensure good contrast for project cards */
+#projects .project-card,
+#projects .project-header,
+#projects .project-body,
+#projects .project-body ul li,
+#projects .tech-stack span {
+  background: #fff !important;
+  color: #222 !important;
+  text-shadow: none !important;
+}
+#projects .project-header h3 {
+  color: #2d2b55 !important;
+}
+#projects .project-duration {
+  color: #000 !important;
+}
+#projects .project-body ul li {
+  color: #222 !important;
+}
+#projects .tech-stack span {
+  background: #f0f0ff !important;
+  color: #554fd8 !important;
+  border: 1px solid #e0e0ff !important;
+}
+
+/* Dark Theme: Ensure good contrast for project cards */
+body.dark-theme #projects .project-card,
+body.dark-theme #projects .project-header,
+body.dark-theme #projects .project-body,
+body.dark-theme #projects .project-body ul li,
+body.dark-theme #projects .tech-stack span {
+  background: #232042 !important;
+  color: #f8f9fa !important;
+  text-shadow: none !important;
+}
+body.dark-theme #projects .project-header h3 {
+  color: #aab6ff !important;
+}
+body.dark-theme #projects .project-body ul li {
+  color: #f8f9fa !important;
+}
+body.dark-theme #projects .tech-stack span {
+  background: #2d2b55 !important;
+  color: #aab6ff !important;
+  border: 1px solid #44416a !important;
+}
+
+/* Make sure we're not changing any project-body properties on hover */
+.project-card:hover .project-body {
+    /* Reset any potential hover effects */
+    padding: 25px; /* Keep the same padding as the non-hover state */
+    transform: none;
+    background: inherit;
+    transition: none;
+} 

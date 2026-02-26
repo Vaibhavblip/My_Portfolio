@@ -1,0 +1,423 @@
+/* Experience Section Enhancements */
+/* Timeline */
+.timeline {
+    position: relative;
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 2rem 0;
+    perspective: 1000px;
+}
+
+.timeline::before {
+    content: '';
+    position: absolute;
+    width: 4px;
+    top: 0;
+    bottom: 0;
+    left: 20px;
+    background: linear-gradient(to bottom, rgba(108, 99, 255, 0.2), var(--primary-color));
+    border-radius: 4px;
+    box-shadow: 0 0 15px rgba(108, 99, 255, 0.5);
+    transform-origin: top;
+    animation: scaleDown 1.5s ease forwards;
+}
+
+@keyframes scaleDown {
+    0% { transform: scaleY(0); }
+    100% { transform: scaleY(1); }
+}
+
+.timeline-item {
+    position: relative;
+    padding-left: 60px;
+    margin-bottom: 40px;
+    transition: all 0.4s ease;
+    transform: translateY(20px);
+    opacity: 0;
+    animation: fadeInUp 0.6s ease forwards;
+    animation-delay: 0.3s;
+}
+
+.timeline-item:hover {
+    transform: translateX(10px) scale(1.01);
+}
+
+.timeline-dot {
+    position: absolute;
+    width: 24px;
+    height: 24px;
+    left: 10px;
+    top: 5px;
+    border-radius: 50%;
+    background: var(--primary-color);
+    box-shadow: 0 0 10px rgba(108, 99, 255, 0.5);
+    z-index: 1;
+    transition: all 0.3s ease;
+}
+
+.timeline-item:hover .timeline-dot {
+    transform: scale(1.2);
+    box-shadow: 0 0 20px rgba(108, 99, 255, 0.8);
+}
+
+.timeline-date {
+    display: inline-block;
+    margin-bottom: 10px;
+    padding: 5px 15px;
+    background: rgba(108, 99, 255, 0.1);
+    border-radius: 20px;
+    font-size: 0.9rem;
+    font-weight: 500;
+    color: var(--primary-color);
+    transition: all 0.3s ease;
+}
+
+.timeline-item:hover .timeline-date {
+    background: rgba(108, 99, 255, 0.2);
+    transform: translateX(5px);
+}
+
+.timeline-content {
+    background: var(--card-bg);
+    border-radius: 10px;
+    padding: 20px;
+    box-shadow: var(--card-shadow);
+    transition: all 0.4s ease;
+    position: relative;
+    overflow: hidden;
+    z-index: 1;
+    transform-style: preserve-3d;
+    transition: transform 0.5s ease;
+}
+
+.timeline-content::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 4px;
+    height: 100%;
+    background: var(--primary-color);
+    transform: scaleY(0);
+    transform-origin: top;
+    transition: transform 0.4s ease;
+    z-index: -1;
+}
+
+.timeline-item:hover .timeline-content::before {
+    transform: scaleY(1);
+}
+
+.timeline-item:hover .timeline-content {
+    box-shadow: 0 10px 30px rgba(45, 43, 85, 0.15);
+    transform: translateX(10px) rotateY(2deg);
+}
+
+.timeline-content h3 {
+    font-size: 1.5rem;
+    font-weight: 600;
+    margin-bottom: 5px;
+    color: var(--secondary-color);
+    transition: all 0.3s ease;
+}
+
+.timeline-item:hover .timeline-content h3 {
+    transform: translateX(10px);
+    color: var(--primary-color);
+}
+
+.timeline-content h4 {
+    font-size: 1.2rem;
+    font-weight: 500;
+    margin-bottom: 15px;
+    color: var(--text-dark);
+    opacity: 0.8;
+    transition: all 0.3s ease;
+}
+
+.timeline-item:hover .timeline-content h4 {
+    transform: translateX(5px);
+}
+
+.timeline-details {
+    padding: 10px 0;
+    position: relative;
+}
+
+.timeline-details h5 {
+    font-size: 1.1rem;
+    font-weight: 500;
+    margin-bottom: 10px;
+    color: var(--text-dark);
+    transition: all 0.3s ease;
+}
+
+.timeline-item:hover .timeline-details h5 {
+    color: var(--primary-color);
+}
+
+.timeline-details ul {
+    padding-left: 20px;
+    transition: all 0.3s ease;
+}
+
+.timeline-details ul li {
+    margin-bottom: 8px;
+    position: relative;
+    padding-left: 5px;
+    transform: translateX(0);
+    opacity: 1;
+    transition: all 0.3s ease 0.1s;
+}
+
+.timeline-item:hover .timeline-details ul li {
+    transform: translateX(10px);
+}
+
+.timeline-item:hover .timeline-details ul li:nth-child(1) {
+    transition-delay: 0.1s;
+}
+
+.timeline-item:hover .timeline-details ul li:nth-child(2) {
+    transition-delay: 0.2s;
+}
+
+.timeline-item:hover .timeline-details ul li:nth-child(3) {
+    transition-delay: 0.3s;
+}
+
+.timeline-details ul li::before {
+    content: '•';
+    position: absolute;
+    left: -15px;
+    color: var(--primary-color);
+    font-size: 1.2rem;
+    transform: scale(1);
+    transition: all 0.3s ease;
+}
+
+.timeline-item:hover .timeline-details ul li::before {
+    transform: scale(1.3);
+}
+
+/* Enhanced hover effects for timeline icons */
+.timeline-date i,
+.timeline-content h3 i,
+.timeline-content h4 i,
+.timeline-details h5 i {
+    margin-right: 8px;
+    transition: all 0.3s ease;
+    color: var(--primary-color);
+    opacity: 0.8;
+}
+
+.timeline-item:hover .timeline-date i,
+.timeline-item:hover .timeline-content h3 i,
+.timeline-item:hover .timeline-content h4 i,
+.timeline-item:hover .timeline-details h5 i {
+    transform: scale(1.2) rotate(5deg);
+    opacity: 1;
+}
+
+/* Add glow effect to timeline dot on hover */
+.timeline-dot::before {
+    content: '';
+    position: absolute;
+    top: -4px;
+    left: -4px;
+    right: -4px;
+    bottom: -4px;
+    background: var(--primary-color);
+    border-radius: 50%;
+    z-index: -1;
+    opacity: 0;
+    transform: scale(0.8);
+    transition: all 0.4s ease;
+}
+
+.timeline-item:hover .timeline-dot::before {
+    opacity: 0.3;
+    transform: scale(1.5);
+    animation: pulse 1.5s infinite;
+}
+
+@keyframes pulse {
+    0% { transform: scale(1); opacity: 0.3; }
+    50% { transform: scale(1.5); opacity: 0.5; }
+    100% { transform: scale(1); opacity: 0.3; }
+}
+
+/* Background gradient effect for timeline content on hover */
+.timeline-content::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(135deg, transparent 70%, rgba(108, 99, 255, 0.1) 100%);
+    opacity: 0;
+    transition: all 0.5s ease;
+    z-index: -1;
+    border-radius: 10px;
+}
+
+.timeline-item:hover .timeline-content::after {
+    opacity: 1;
+}
+
+/* Experience-specific tech stack */
+#experience .tech-stack {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 15px;
+}
+
+#experience .tech-stack span {
+    display: inline-block;
+    padding: 5px 12px;
+    border-radius: 20px;
+    font-size: 0.8rem;
+    font-weight: 500;
+    background: rgba(108, 99, 255, 0.1);
+    color: var(--primary-color);
+    transition: all 0.3s ease;
+    position: relative;
+    overflow: hidden;
+    z-index: 1;
+}
+
+#experience .tech-stack span::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: var(--primary-color);
+    z-index: -1;
+    transform: translateX(-100%);
+    transition: all 0.3s ease;
+}
+
+#experience .timeline-item:hover .tech-stack span {
+    color: var(--text-light);
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(108, 99, 255, 0.3);
+}
+
+#experience .timeline-item:hover .tech-stack span::before {
+    transform: translateX(0);
+}
+
+#experience .timeline-item:hover .tech-stack span:nth-child(1) {
+    transition-delay: 0.1s;
+}
+
+#experience .timeline-item:hover .tech-stack span:nth-child(2) {
+    transition-delay: 0.15s;
+}
+
+#experience .timeline-item:hover .tech-stack span:nth-child(3) {
+    transition-delay: 0.2s;
+}
+
+#experience .timeline-item:hover .tech-stack span:nth-child(4) {
+    transition-delay: 0.25s;
+}
+
+#experience .timeline-item:hover .tech-stack span:nth-child(5) {
+    transition-delay: 0.3s;
+}
+
+#experience .timeline-item:hover .tech-stack span:nth-child(6) {
+    transition-delay: 0.35s;
+}
+
+/* Tech stack pill animation */
+#experience .tech-stack span:hover {
+    transform: translateY(-5px) scale(1.05) !important;
+    box-shadow: 0 8px 20px rgba(108, 99, 255, 0.4) !important;
+    z-index: 2;
+}
+
+/* Animated background for tech stack on hover */
+@keyframes gradientMove {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+#experience .timeline-item:hover .tech-stack span {
+    background: linear-gradient(90deg, var(--primary-color), #554fd8, #8c87ff);
+    background-size: 200% 200%;
+    animation: gradientMove 3s ease infinite;
+    color: white;
+}
+
+/* Remove before pseudo-element when using gradient background */
+#experience .timeline-item:hover .tech-stack span::before {
+    transform: translateX(-100%);
+}
+
+/* Experience section animations */
+#experience.section.active .timeline-item {
+    animation: fadeInLeft 0.6s ease forwards;
+}
+
+#experience.section.active .timeline-item:nth-child(1) {
+    animation-delay: 0.2s;
+}
+
+#experience.section.active .timeline-item:nth-child(2) {
+    animation-delay: 0.4s;
+}
+
+#experience.section.active .timeline-item:nth-child(3) {
+    animation-delay: 0.6s;
+}
+
+/* Dark theme specific styling for experience section */
+body.dark-theme .timeline::before {
+    background: linear-gradient(to bottom, rgba(108, 99, 255, 0.3), var(--primary-color));
+    box-shadow: 0 0 20px rgba(108, 99, 255, 0.3);
+}
+
+body.dark-theme .timeline-content {
+    background: var(--card-bg);
+}
+
+body.dark-theme .timeline-date {
+    background: rgba(108, 99, 255, 0.2);
+}
+
+body.dark-theme .timeline-item:hover .timeline-date {
+    background: rgba(108, 99, 255, 0.3);
+}
+
+body.dark-theme #experience .tech-stack span {
+    background: rgba(108, 99, 255, 0.2);
+}
+
+@media screen and (max-width: 768px) {
+    .timeline-item {
+        padding-left: 45px;
+    }
+    
+    .timeline::before {
+        left: 15px;
+    }
+    
+    .timeline-dot {
+        left: 5px;
+    }
+    
+    .timeline-content h3 {
+        font-size: 1.3rem;
+    }
+    
+    .timeline-content h4 {
+        font-size: 1.1rem;
+    }
+} 

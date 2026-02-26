@@ -1,0 +1,943 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vaibhav Kumar - Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="projects.css">
+    <link rel="stylesheet" href="experience.css">
+    <link rel="stylesheet" href="modal.css">
+    <link rel="stylesheet" href="override.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <!-- Navigation -->
+        <nav id="navbar">
+            <div class="logo">Vaibhav Kumar</div>
+            <ul class="nav-links">
+                <li><button class="nav-btn active" data-section="home">Home</button></li>
+                <li><button class="nav-btn" data-section="skills">Skills</button></li>
+                <li><button class="nav-btn" data-section="experience">Experience</button></li>
+                <li><button class="nav-btn" data-section="projects">Projects</button></li>
+                <li><button class="nav-btn" data-section="certificates">Certificates</button></li>
+                <li><button class="nav-btn" data-section="education">Education</button></li>
+            </ul>
+            <div class="theme-toggle">
+                <button id="theme-toggle-btn">
+                    <i class="fas fa-moon"></i>
+                    <i class="fas fa-sun"></i>
+                </button>
+            </div>
+            <div class="menu-toggle">
+                <i class="fas fa-bars"></i>
+            </div>
+        </nav>
+
+        <!-- Main Content -->
+        <main id="main-content">
+            <!-- Home Section - Completely Separate -->
+            <section id="home" class="section active" style="display: flex;" data-page="home">
+                <div class="section-content">
+                    <div class="profile-info">
+                        <div class="profile-image-container">
+                            <img src="My Image.jpg" alt="Vaibhav Kumar" class="profile-image">
+                        </div>
+                        <h1 class="name">Vaibhav Kumar</h1>
+                        <div class="tagline">I'm a <span class="typed-text"></span><span class="cursor">&nbsp;</span></div>
+                        <div class="cta-buttons">
+                            <button class="cta-btn primary">Download CV</button>
+                            <button class="cta-btn secondary" id="contact-btn">Contact Me</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Contact Modal -->
+                <div id="contact-modal" class="modal">
+                    <div class="modal-content">
+                        <span class="close-modal" id="close-contact">&times;</span>
+                        <h2>Contact Information</h2>
+                        <div class="contact-info">
+                            <div class="contact-item">
+                                <i class="fab fa-linkedin"></i>
+                                <a href="https://www.linkedin.com/in/vaibhav-kumar-938836312/" target="_blank">linkedin.com/in/vaibhav-kumar</a>
+                            </div>
+                            <div class="contact-item">
+                                <i class="fab fa-github"></i>
+                                <a href="https://github.com/Vaibhavblip" target="_blank">github.com/Vaibhavblip</a>
+                            </div>
+                            <div class="contact-item">
+                                <i class="fas fa-envelope"></i>
+                                <a href="mailto:vaibhav1110kumar@gmail.com">vaibhav1110kumar@gmail.com</a>
+                            </div>
+                            <div class="contact-item">
+                                <i class="fas fa-phone"></i>
+                                <span>+91-6203478200</span>
+                            </div>
+                        </div>
+                        <div class="contact-form">
+                            <h3>Send me a message</h3>
+                            <form id="contact-form">
+                                <div class="form-group">
+                                    <label for="name">Your Name</label>
+                                    <input type="text" id="name" name="name" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="email">Your Email</label>
+                                    <input type="email" id="email" name="email" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="message">Message</label>
+                                    <textarea id="message" name="message" rows="5" required></textarea>
+                                </div>
+                                <button type="submit" class="submit-btn">Send Message</button>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Skills Section - Completely Separate -->
+            <section id="skills" class="section" style="display: none;" data-page="skills">
+                <div class="section-content">
+                    <h2 class="section-title">Skills</h2>
+                    <div class="skills-container">
+                        <div class="skill-category">
+                            <h3><i class="fas fa-code"></i> Languages</h3>
+                            <div class="skill-items">
+                                <div class="skill-item">
+                                    <div class="skill-name">C</div>
+                                </div>
+                                <div class="skill-item">
+                                    <div class="skill-name">C++</div>
+                                </div>
+                                <div class="skill-item">
+                                    <div class="skill-name">DSA</div>
+                                </div>
+                                <div class="skill-item">
+                                    <div class="skill-name">Java</div>
+                                </div>
+                                <div class="skill-item">
+                                    <div class="skill-name">JavaScript</div>
+                                </div>
+                                <div class="skill-item">
+                                    <div class="skill-name">Python</div>
+                                </div>
+                                <div class="skill-item">
+                                    <div class="skill-name">PHP</div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="skill-category">
+                            <h3><i class="fas fa-layer-group"></i> Frameworks</h3>
+                            <div class="skill-items">
+                                <div class="skill-item">
+                                    <div class="skill-name">HTML & CSS</div>
+                                </div>
+                                <div class="skill-item">
+                                    <div class="skill-name">Bootstrap</div>
+                                </div>
+                                <div class="skill-item">
+                                    <div class="skill-name">React.JS</div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="skill-category">
+                            <h3><i class="fas fa-tools"></i> Tools/Platforms</h3>
+                            <div class="skill-items">
+                                <div class="skill-item">
+                                    <div class="skill-name">MySQL Work Bench</div>
+                                </div>
+                                <div class="skill-item">
+                                    <div class="skill-name">V.S. Code</div>
+                                </div>
+                                <div class="skill-item">
+                                    <div class="skill-name">Eclipse</div>
+                                </div>
+                                <div class="skill-item">
+                                    <div class="skill-name">PyCharm</div>
+                                </div>
+                                <div class="skill-item">
+                                    <div class="skill-name">IntelliJ IDEA</div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="skill-category">
+                            <h3><i class="fas fa-brain"></i> Soft Skills</h3>
+                            <div class="skill-items">
+                                <div class="skill-item">
+                                    <div class="skill-name">Continuous Learning</div>
+                                </div>
+                                <div class="skill-item">
+                                    <div class="skill-name">Critical Thinking</div>
+                                </div>
+                                <div class="skill-item">
+                                    <div class="skill-name">Patience</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Experience Section - Completely Separate -->
+            <section id="experience" class="section" style="display: none;" data-page="experience">
+                <div class="section-content">
+                    <h2 class="section-title">Experience</h2>
+                    <div class="timeline">
+                        <div class="timeline-item">
+                            <div class="timeline-dot"></div>
+                            <div class="timeline-date">
+                                <i class="fas fa-calendar-alt"></i>
+                                May 2023 - July 2023
+                            </div>
+                            <div class="timeline-content">
+                                <h3><i class="fas fa-laptop-code"></i> Web Development Intern</h3>
+                                <h4><i class="fas fa-building"></i> Yash Infosoft</h4>
+                                <div class="timeline-details">
+                                    <h5><i class="fas fa-project-diagram"></i> Project Overview:</h5>
+                                    <ul>
+                                        <li>A curated learning platform offering educational resources with user authentication and categorized content.</li>
+                                        <li>Built using HTML, CSS, JavaScript, Bootstrap (frontend) and PHP, MySQL (backend & database management).</li>
+                                        <li>Included responsive design, user authentication, and resource categorization for seamless learning access.</li>
+                                    </ul>
+                                    <div class="tech-stack">
+                                        <span>HTML</span>
+                                        <span>CSS</span>
+                                        <span>JavaScript</span>
+                                        <span>Bootstrap</span>
+                                        <span>PHP</span>
+                                        <span>MySQL</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Add more experience entries with similar structure for future use -->
+                    </div>
+                </div>
+            </section>
+
+            <!-- Projects Section - Completely Separate -->
+            <section id="projects" class="section" style="display: none;" data-page="projects">
+                <div class="section-content">
+                    <h2 class="section-title">Projects</h2>
+                    <div class="projects-container">
+
+                        <div class="project-card">
+                            <div class="project-inner">
+                                <div class="project-header">
+                                    <h3>Curfew E-Pass Management System</h3>
+                                    <div class="project-duration">Sep 2025 - Nov 2025</div>
+                                </div>
+                                <div class="project-body">
+                                    <ul>
+                                        <li>Developed secure role-based access control (RBAC) system with admin authentication and session management using PHP and MySQL</li>
+                                        <li>Implemented dynamic user management dashboard with real-time statistics, search/filter functionality, and responsive Bootstrap 5 UI.</li>
+                                        <li>Built CRUD operations with PDO prepared statements for SQL injection prevention and cascading delete protection</li>
+                                    </ul>
+                                    <div class="tech-stack">
+                                        <span>HTML</span>
+                                        <span>CSS</span>
+                                        <span>JavaScript</span>
+                                        <span>Bootstrap-5</span>
+                                        <span>PHP</span>
+                                        <span>MySQL</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="project-card">
+                            <div class="project-inner">
+                                <div class="project-header">
+                                    <h3>Advanced JetSetGo Airline Booking System</h3>
+                                    <div class="project-duration">Sep 2025 - Nov 2025</div>
+                                </div>
+                                <div class="project-body">
+                                    <ul>
+                                        <li>Developed an Airline Booking System using Python to efficiently manage flight reservations, passenger records, and airline schedules.</li>
+                                        <li>Implemented database operations using MySQL, ensuring secure, reliable, and optimized data storage and retrieval.</li>
+                                        <li>Designed a user-friendly interface using Python GUI frameworks (such as Tkinter) to provide smooth customer interaction and administrative management.</li>
+                                    </ul>
+                                    <div class="tech-stack">
+                                        <span>Python</span>
+                                        <span>Tkinter</span>
+                                        <span>MySQL</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="project-card">
+                            <div class="project-inner">
+                                <div class="project-header">
+                                    <h3>JetSetGo Airline Booking System</h3>
+                                    <div class="project-duration">Mar 2025 - May 2025</div>
+                                </div>
+                                <div class="project-body">
+                                    <ul>
+                                        <li>Developed an Airline Booking System to manage flight reservations, passenger details, and airline scheduling efficiently.</li>
+                                        <li>Utilized MySQL for database management on the MySQL Server platform, ensuring secure and optimized data storage and retrieval.</li>
+                                        <li>Designed an intuitive user interface using Java Swing (JSWING) for seamless customer interactions and administrative control.</li>
+                                    </ul>
+                                    <div class="tech-stack">
+                                        <span>Java Swing</span>
+                                        <span>MySQL</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="project-card">
+                            <div class="project-inner">
+                                <div class="project-header">
+                                    <h3>Food Delivery System</h3>
+                                    <div class="project-duration">Oct 2024 - Nov 2024</div>
+                                </div>
+                                <div class="project-body">
+                                    <ul>
+                                        <li>A Food Delivery Management System that efficiently manages orders, tracks deliveries, and handles customer and restaurant data.</li>
+                                        <li>Used MySQL for database management on the MySQL Server platform, ensuring optimized data handling and performance.</li>
+                                        <li>Included order processing, real-time updates, and data analytics to enhance delivery operations and optimize efficiency.</li>
+                                    </ul>
+                                    <div class="tech-stack">
+                                        <span>MySQL</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="project-card">
+                            <div class="project-inner">
+                                <div class="project-header">
+                                    <h3>Mini Learn</h3>
+                                    <div class="project-duration">May 2023 - July 2023</div>
+                                </div>
+                                <div class="project-body">
+                                    <ul>
+                                        <li>Mini Learn is an interactive platform providing curated educational resources with user authentication and resource categorization.</li>
+                                        <li>Built using HTML, CSS, JavaScript, Bootstrap (frontend) and PHP, MySQL (backend & database management) for seamless functionality.</li>
+                                        <li>Features responsive design, secure user authentication, and efficient resource categorization for enhanced user experience.</li>
+                                    </ul>
+                                    <div class="tech-stack">
+                                        <span>HTML</span>
+                                        <span>CSS</span>
+                                        <span>JavaScript</span>
+                                        <span>Bootstrap</span>
+                                        <span>PHP</span>
+                                        <span>MySQL</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Certificates Section - Completely Separate -->
+            <section id="certificates" class="section" style="display: none;" data-page="certificates">
+                <div class="section-content">
+                    <h2 class="section-title">Certificates</h2>
+                    <div class="certificates-container">
+
+                        <div class="certificate-card" data-certificate="SQL (Advanced) by HackerRank" data-date="22nd September 2025"
+                        data-image="https://res.cloudinary.com/dqdnibhz3/image/upload/v1767181012/SQL_ADVANCE_BY_HACKERANK_page-0001_icaaeb.jpg">
+                            <div class="certificate-inner">
+                                <div class="certificate-front">
+                                    <div class="certificate-icon"><i class="fa-solid fa-database"></i></div>
+                                    <h3>SQL (Advanced)</h3>
+                                    <p>HackerRank</p>
+                                    <span class="certificate-date">22nd September 2025</span>
+                                </div>
+                                <div class="certificate-back">
+                                    <div class="certificate-details">
+                                        <h3>SQL (Advanced)</h3>
+                                        <p>Issuer: HackerRank</p>
+                                        <p>Date: 22nd September 2025</p>
+                                        <button class="view-certificate">View Certificate</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="certificate-card" data-certificate="Java With GUI by CSE Pathshala" data-date="03rd August 2025"
+                        data-image="https://res.cloudinary.com/dqdnibhz3/image/upload/v1755415658/11_vsgect.png">
+                            <div class="certificate-inner">
+                                <div class="certificate-front">
+                                    <div class="certificate-icon"><i class="fab fa-java"></i></div>
+                                    <h3>Java With GUI</h3>
+                                    <p>CSE Pathshala</p>
+                                    <span class="certificate-date">03rd August 2025</span>
+                                </div>
+                                <div class="certificate-back">
+                                    <div class="certificate-details">
+                                        <h3>Java With GUI</h3>
+                                        <p>Issuer: CSE Pathshala</p>
+                                        <p>Date: 03rd August 2025</p>
+                                        <button class="view-certificate">View Certificate</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="certificate-card" data-certificate="IOS Development for Beginners: Master Swift and App Building by GeeksforGeeks" data-date="25th June 2025"
+                        data-image="https://res.cloudinary.com/dqdnibhz3/image/upload/v1752654903/IOS_Development_for_Begineers_Master_Swift_and_App_Building_page-0001_b2clr0.jpg">
+                            <div class="certificate-inner">
+                                <div class="certificate-front">
+                                    <div class="certificate-icon"><i class="fab fa-gg"></i></div>
+                                    <h3>IOS Development for Beginners: Master Swift and App Building</h3>
+                                    <p>GeeksforGeeks</p>
+                                    <span class="certificate-date">25th June 2025</span>
+                                </div>
+                                <div class="certificate-back">
+                                    <div class="certificate-details">
+                                        <h3>IOS Development for Beginners: Master Swift and App Building</h3>
+                                        <p>Issuer: GeeksforGeeks</p>
+                                        <p>Date: 25th June 2025</p>
+                                        <button class="view-certificate">View Certificate</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="certificate-card" data-certificate="Data Engineering Course With Hadoop and Spark by GeeksforGeeks" data-date="25th June 2025"
+                        data-image="https://res.cloudinary.com/dqdnibhz3/image/upload/v1752652440/Data_Engineering_Course_With_Hadoop_and_Spark_p2o596.jpg">
+                            <div class="certificate-inner">
+                                <div class="certificate-front">
+                                    <div class="certificate-icon"><i class="fab fa-gg"></i></div>
+                                    <h3>Data Engineering Course With Hadoop and Spark</h3>
+                                    <p>GeeksforGeeks</p>
+                                    <span class="certificate-date">25th June 2025</span>
+                                </div>
+                                <div class="certificate-back">
+                                    <div class="certificate-details">
+                                        <h3>Data Engineering Course With Hadoop and Spark</h3>
+                                        <p>Issuer: GeeksforGeeks</p>
+                                        <p>Date: 25th June 2025</p>
+                                        <button class="view-certificate">View Certificate</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="certificate-card" data-certificate="Innovating With Google Cloud AI by Google with Simplilearn" data-date="26th May 2025"
+                        data-image="https://res.cloudinary.com/dqdnibhz3/image/upload/v1752651252/INNOVATING_WITH_GOOGLE_CLOUD_AI_page-0001_ykb1j8.jpg">
+                            <div class="certificate-inner">
+                                <div class="certificate-front">
+                                    <div class="certificate-icon"><i class="fab fa-google"></i></div>
+                                    <h3>Innovating With Google Cloud AI</h3>
+                                    <p>Google with Simplilearn</p>
+                                    <span class="certificate-date">26th May 2025</span>
+                                </div>
+                                <div class="certificate-back">
+                                    <div class="certificate-details">
+                                        <h3>Innovating With Google Cloud AI</h3>
+                                        <p>Issuer: Google with Simplilearn</p>
+                                        <p>Date: 26th May 2025</p>
+                                        <button class="view-certificate">View Certificate</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="certificate-card" data-certificate="Research On: The Impact of Automation & AI on Employment by AMIEE" data-date="19th April 2025"
+                        data-image="https://res.cloudinary.com/dqdnibhz3/image/upload/v1747502864/AI_RESEARCH_PAPER_CERTIFICATE_page-0001_zmbu69.jpg">
+                            <div class="certificate-inner">
+                                <div class="certificate-front">
+                                    <div class="certificate-icon"><i class="fab fa-researchgate"></i></div>
+                                    <h3>The Impact of Automation & AI on Employment</h3>
+                                    <p>AMIEE</p>
+                                    <span class="certificate-date">19th April 2025</span>
+                                </div>
+                                <div class="certificate-back">
+                                    <div class="certificate-details">
+                                        <h3>Research On: The Impact of Automation & AI on Employment</h3>
+                                        <p>Issuer: AMIEE</p>
+                                        <p>Date: 19th April 2025</p>
+                                        <button class="view-certificate">View Certificate</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="certificate-card" data-certificate="Microsoft Introduction to Copilot for Startups by Simplilearn" data-date="1st April 2025"
+                        data-image="https://res.cloudinary.com/dqdnibhz3/image/upload/v1747482973/MICROSOFT_OF_COPILOT_FOR_STARTUPS_CERTIFICATE_page-0001_pz1ygz.jpg">
+                            <div class="certificate-inner">
+                                <div class="certificate-front">
+                                    <div class="certificate-icon"><i class="fab fa-microsoft"></i></div>
+                                    <h3>Introduction to Copilot for Startups</h3>
+                                    <p>Simplilearn</p>
+                                    <span class="certificate-date">1st April 2025</span>
+                                </div>
+                                <div class="certificate-back">
+                                    <div class="certificate-details">
+                                        <h3>Introduction to Copilot for Startups</h3>
+                                        <p>Issuer: Simplilearn</p>
+                                        <p>Date: 1st April 2025</p>
+                                        <button class="view-certificate">View Certificate</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="certificate-card" data-certificate="AWS Cloud Adoption Framework (CAF) by Simplilearn" data-date="1st April 2025"
+                        data-image="https://res.cloudinary.com/dqdnibhz3/image/upload/v1747481492/AWS_CLOUD_ADOPTION_FRAMEWORK_CERTIFICATE_page-0001_at5mib.jpg">
+                            <div class="certificate-inner">
+                                <div class="certificate-front">
+                                    <div class="certificate-icon"><i class="fab fa-aws"></i></div>
+                                    <h3>AWS Cloud Adoption Framework (CAF)</h3>
+                                    <p>Simplilearn</p>
+                                    <span class="certificate-date">1st April 2025</span>
+                                </div>
+                                <div class="certificate-back">
+                                    <div class="certificate-details">
+                                        <h3>AWS Cloud Adoption Framework (CAF)</h3>
+                                        <p>Issuer: Simplilearn</p>
+                                        <p>Date: 1st April 2025</p>
+                                        <button class="view-certificate">View Certificate</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="certificate-card" data-certificate="Python (Basic) by HackerRank" data-date="31st March 2025"
+                        data-image="https://res.cloudinary.com/dqdnibhz3/image/upload/v1747480856/HACKERANK_OF_PYTHON_BASIC_CERTIFICATE_page-0001_h2vuk7.jpg">
+                            <div class="certificate-inner">
+                                <div class="certificate-front">
+                                    <div class="certificate-icon"><i class="fab fa-python"></i></div>
+                                    <h3>Python (Basic)</h3>
+                                    <p>HackerRank</p>
+                                    <span class="certificate-date">31st March 2025</span>
+                                </div>
+                                <div class="certificate-back">
+                                    <div class="certificate-details">
+                                        <h3>Python (Basic)</h3>
+                                        <p>Issuer: HackerRank</p>
+                                        <p>Date: 31st March 2025</p>
+                                        <button class="view-certificate">View Certificate</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="certificate-card" data-certificate="Artificial Intelligence Powered Digital Marketing by Udemy" data-date="29th March 2025"
+                        data-image="https://res.cloudinary.com/dqdnibhz3/image/upload/v1747502394/ARTIFICIAL_INTELLIGENCE_POWERED_DIGITAL_MARKETING_page-0001_mix00e.jpg">
+                            <div class="certificate-inner">
+                                <div class="certificate-front">
+                                    <div class="certificate-icon"><i class="fa-solid fa-microchip"></i></div>
+                                    <h3>Artificial Intelligence Powered Digital Marketing</h3>
+                                    <p>Udemy</p>
+                                    <span class="certificate-date">29th March 2025</span>
+                                </div>
+                                <div class="certificate-back">
+                                    <div class="certificate-details">
+                                        <h3>Artificial Intelligence Powered Digital Marketing</h3>
+                                        <p>Issuer: Udemy</p>
+                                        <p>Date: 29th March 2025</p>
+                                        <button class="view-certificate">View Certificate</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="certificate-card" data-certificate="AWS Essentials: A Beginner's Guide by Udemy" data-date="29th March 2025"
+                        data-image="https://res.cloudinary.com/dqdnibhz3/image/upload/v1747502115/AWS_ESSENTIALS_page-0001_q1qbb4.jpg">
+                            <div class="certificate-inner">
+                                <div class="certificate-front">
+                                    <div class="certificate-icon"><i class="fab fa-aws"></i></div>
+                                    <h3>AWS Essentials: A Beginner's Guide</h3>
+                                    <p>Udemy</p>
+                                    <span class="certificate-date">29th March 2025</span>
+                                </div>
+                                <div class="certificate-back">
+                                    <div class="certificate-details">
+                                        <h3>AWS Essentials: A Beginner's Guide</h3>
+                                        <p>Issuer: Udemy</p>
+                                        <p>Date: 29th March 2025</p>
+                                        <button class="view-certificate">View Certificate</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="certificate-card" data-certificate="Automated Machine Learning(Google & Apple) by Udemy" data-date="27th March 2025"
+                        data-image="https://res.cloudinary.com/dqdnibhz3/image/upload/v1747501525/AUTOMATED_MACHINE_LEARNING_page-0001_c7bnn0.jpg">
+                            <div class="certificate-inner">
+                                <div class="certificate-front">
+                                    <div class="certificate-icon"><i class="fa-solid fa-robot"></i></div>
+                                    <h3>Automated Machine Learning(Google & Apple)</h3>
+                                    <p>Udemy</p>
+                                    <span class="certificate-date">27th March 2025</span>
+                                </div>
+                                <div class="certificate-back">
+                                    <div class="certificate-details">
+                                        <h3>Automated Machine Learning(Google & Apple)</h3>
+                                        <p>Issuer: Udemy</p>
+                                        <p>Date: 27th March 2025</p>
+                                        <button class="view-certificate">View Certificate</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="certificate-card" data-certificate="Large Languages Models (LLMs) by Cursa" data-date="25th March 2025"
+                        data-image="https://res.cloudinary.com/dqdnibhz3/image/upload/v1747499757/LARGE_LANGUAGE_MODEL_page-0001_k0nb0k.jpg">
+                            <div class="certificate-inner">
+                                <div class="certificate-front">
+                                    <div class="certificate-icon"><i class="fa-solid fa-brain"></i></div>
+                                    <h3>Large Languages Models (LLMs)</h3>
+                                    <p>Cursa</p>
+                                    <span class="certificate-date">25th March 2025</span>
+                                </div>
+                                <div class="certificate-back">
+                                    <div class="certificate-details">
+                                        <h3>Large Languages Models (LLMs)</h3>
+                                        <p>Issuer: Cursa</p>
+                                        <p>Date: 25th March 2025</p>
+                                        <button class="view-certificate">View Certificate</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="certificate-card" data-certificate="CSS, JavaScript, and PHP by Udemy" data-date="25th March 2025"
+                        data-image="https://res.cloudinary.com/dqdnibhz3/image/upload/v1747480566/CSS_JAVASCRIPT_AND_PHP_page-0001_pav1sc.jpg">
+                            <div class="certificate-inner">
+                                <div class="certificate-front">
+                                    <div class="certificate-icon"><i class="fab fa-js"></i></div>
+                                    <h3>CSS, JavaScript, and PHP</h3>
+                                    <p>Udemy</p>
+                                    <span class="certificate-date">25th March 2025</span>
+                                </div>
+                                <div class="certificate-back">
+                                    <div class="certificate-details">
+                                        <h3>CSS, JavaScript, and PHP</h3>
+                                        <p>Issuer: Udemy</p>
+                                        <p>Date: 25th March 2025</p>
+                                        <button class="view-certificate">View Certificate</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="certificate-card" data-certificate="OOPs in Java by Simplilearn" data-date="22nd March 2025"
+                        data-image="https://res.cloudinary.com/dqdnibhz3/image/upload/v1747500182/JAVA_PROGRAMMING_2_OOPS_page-0001_glwkan.jpg">
+                            <div class="certificate-inner">
+                                <div class="certificate-front">
+                                    <div class="certificate-icon"><i class="fab fa-java"></i></div>
+                                    <h3>OOPs in Java</h3>
+                                    <p>Simplilearn</p>
+                                    <span class="certificate-date">22nd March 2025</span>
+                                </div>
+                                <div class="certificate-back">
+                                    <div class="certificate-details">
+                                        <h3>OOPs in Java</h3>
+                                        <p>Issuer: Simplilearn</p>
+                                        <p>Date: 22nd March 2025</p>
+                                        <button class="view-certificate">View Certificate</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="certificate-card" data-certificate="Complete Java Programming for Beginners by Simplilearn" data-date="13th February 2025"
+                        data-image="https://res.cloudinary.com/dqdnibhz3/image/upload/v1747480165/JAVA_PROGRAMMING_1_page-0001_wu192d.jpg">
+                            <div class="certificate-inner">
+                                <div class="certificate-front">
+                                    <div class="certificate-icon"><i class="fab fa-java"></i></div>
+                                    <h3>Complete Java Programming for Beginners</h3>
+                                    <p>Simplilearn</p>
+                                    <span class="certificate-date">13th February 2025</span>
+                                </div>
+                                <div class="certificate-back">
+                                    <div class="certificate-details">
+                                        <h3>Complete Java Programming for Beginners</h3>
+                                        <p>Issuer: Simplilearn</p>
+                                        <p>Date: 13th February 2025</p>
+                                        <button class="view-certificate">View Certificate</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="certificate-card" data-certificate="Object Oriented Programming using C++ by NEO colab" data-date="02nd January 2025"
+                        data-image="https://res.cloudinary.com/dqdnibhz3/image/upload/v1747500588/I_AM_NEOCOLAB_IN_CPP_CERTIFICATE.ai_page-0001_ojqb1n.jpg">
+                            <div class="certificate-inner">
+                                <div class="certificate-front">
+                                    <div class="certificate-icon"><i class="fab fa-c"></i></div>
+                                    <h3>Object Oriented Programming using C++</h3>
+                                    <p>NEO colab</p>
+                                    <span class="certificate-date">02nd January 2025</span>
+                                </div>
+                                <div class="certificate-back">
+                                    <div class="certificate-details">
+                                        <h3>Object Oriented Programming using C++</h3>
+                                        <p>Issuer: NEO colab</p>
+                                        <p>Date: 02nd January 2025</p>
+                                        <button class="view-certificate">View Certificate</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="certificate-card" data-certificate="The Generative AI Revolution by AWS" data-date="20th September 2024"
+                        data-image="https://res.cloudinary.com/dqdnibhz3/image/upload/v1747499090/AWS_CERTIFICATE_page-0001_rq8wht.jpg">
+                            <div class="certificate-inner">
+                                <div class="certificate-front">
+                                    <div class="certificate-icon"><i class="fab fa-aws"></i></div>
+                                    <h3>The Generative AI Revolution</h3>
+                                    <p>AWS</p>
+                                    <span class="certificate-date">20th September 2024</span>
+                                </div>
+                                <div class="certificate-back">
+                                    <div class="certificate-details">
+                                        <h3>The Generative AI Revolution</h3>
+                                        <p>Issuer: AWS</p>
+                                        <p>Date: 20th September 2024</p>
+                                        <button class="view-certificate">View Certificate</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="certificate-card" data-certificate="Elevating Cyber Security Talent by Deakin University" data-date="17th September 2024"
+                        data-image="https://res.cloudinary.com/dqdnibhz3/image/upload/v1752649410/DAKIN_UNIVERSITY_page-0001_imxbq8.jpg">
+                            <div class="certificate-inner">
+                                <div class="certificate-front">
+                                    <div class="certificate-icon"><i class="fa-solid fa-university"></i></div>
+                                    <h3>Elevating Cyber Security Talent</h3>
+                                    <p>Deakin University</p>
+                                    <span class="certificate-date">17th September 2024</span>
+                                </div>
+                                <div class="certificate-back">
+                                    <div class="certificate-details">
+                                        <h3>Elevating Cyber Security Talent</h3>
+                                        <p>Issuer: Deakin University</p>
+                                        <p>Date: 17th September 2024</p>
+                                        <button class="view-certificate">View Certificate</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="certificate-card" data-certificate="Introduction to HTML by Simplilearn" data-date="28th April 2024"
+                        data-image="https://res.cloudinary.com/dqdnibhz3/image/upload/v1747501044/INTRODUCTION_TO_HTML_CERTIFICATE_page-0001_ieu8e7.jpg">
+                            <div class="certificate-inner">
+                                <div class="certificate-front">
+                                    <div class="certificate-icon"><i class="fab fa-html5"></i></div>
+                                    <h3>Introduction to HTML</h3>
+                                    <p>Simplilearn</p>
+                                    <span class="certificate-date">28th April 2024</span>
+                                </div>
+                                <div class="certificate-back">
+                                    <div class="certificate-details">
+                                        <h3>Introduction to HTML</h3>
+                                        <p>Issuer: Simplilearn</p>
+                                        <p>Date: 28th April 2024</p>
+                                        <button class="view-certificate">View Certificate</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="certificate-card" data-certificate="Website UI/UX Desigining using ChatGPT by Simplilearn" data-date="18th January 2024"
+                        data-image="https://res.cloudinary.com/dqdnibhz3/image/upload/v1747498496/WEBSITE_DESIGNING_USING_CHATGPT_CERTIFICATE_page-0001_tinpuv.jpg">
+                            <div class="certificate-inner">
+                                <div class="certificate-front">
+                                    <div class="certificate-icon"><i class="fa-solid fa-globe"></i></div>
+                                    <h3>Website UI/UX Desigining using ChatGPT</h3>
+                                    <p>Simplilearn</p>
+                                    <span class="certificate-date">18th January 2024</span>
+                                </div>
+                                <div class="certificate-back">
+                                    <div class="certificate-details">
+                                        <h3>Website UI/UX Desigining using ChatGPT</h3>
+                                        <p>Issuer: Simplilearn</p>
+                                        <p>Date: 18th January 2024</p>
+                                        <button class="view-certificate">View Certificate</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="certificate-card" data-certificate="Introduction to MS Excel by Simplilearn" data-date="11st January 2024"
+                        data-image="https://res.cloudinary.com/dqdnibhz3/image/upload/v1747484735/INTRODUCTION_TO_MS_EXCEL_CERTIFICATE_page-0001_eaxh9a.jpg">
+                            <div class="certificate-inner">
+                                <div class="certificate-front">
+                                    <div class="certificate-icon"><i class="fab fa-microsoft"></i></div>
+                                    <h3>Introduction to MS Excel</h3>
+                                    <p>Simplilearn</p>
+                                    <span class="certificate-date">11st January 2024</span>
+                                </div>
+                                <div class="certificate-back">
+                                    <div class="certificate-details">
+                                        <h3>Introduction to MS Excel</h3>
+                                        <p>Issuer: Simplilearn</p>
+                                        <p>Date: 11st December 2024</p>
+                                        <button class="view-certificate">View Certificate</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="certificate-card" data-certificate="SQL Tutorial for Beginners by Great Learning" data-date="December 2023"
+                        data-image="https://res.cloudinary.com/dqdnibhz3/image/upload/v1747484291/SQL_CERTIFICATE_page-0001_kidpwx.jpg">
+                            <div class="certificate-inner">
+                                <div class="certificate-front">
+                                    <div class="certificate-icon"><i class="fa-solid fa-database"></i></div>
+                                    <h3>SQL Tutorial for Beginners</h3>
+                                    <p>Great Learning</p>
+                                    <span class="certificate-date">December 2023</span>
+                                </div>
+                                <div class="certificate-back">
+                                    <div class="certificate-details">
+                                        <h3>SQL Tutorial for Beginners</h3>
+                                        <p>Issuer: Great Learning</p>
+                                        <p>Date: December 2023</p>
+                                        <button class="view-certificate">View Certificate</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="certificate-card" data-certificate="Complete C Programming by Great Learning" data-date="February 2023"
+                        data-image="https://res.cloudinary.com/dqdnibhz3/image/upload/v1747483983/C_PROGRAMMING_CERTIFICATE_page-0001_syv2bs.jpg">
+                            <div class="certificate-inner">
+                                <div class="certificate-front">
+                                    <div class="certificate-icon"><i class="fab fa-c"></i></div>
+                                    <h3>Complete C Programming</h3>
+                                    <p>Great Learning</p>
+                                    <span class="certificate-date">February 2023</span>
+                                </div>
+                                <div class="certificate-back">
+                                    <div class="certificate-details">
+                                        <h3>Complete C Programming</h3>
+                                        <p>Issuer: Great Learning</p>
+                                        <p>Date: February 2023</p>
+                                        <button class="view-certificate">View Certificate</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="certificate-card" data-certificate="Python Programming by Great Learning" data-date="February 2023"
+                        data-image="https://res.cloudinary.com/dqdnibhz3/image/upload/v1747480029/PYTHON_PROGRAMMING_CERTIFICATE_page-0001_lzcj1y.jpg">
+                            <div class="certificate-inner">
+                                <div class="certificate-front">
+                                    <div class="certificate-icon"><i class="fab fa-python"></i></div>
+                                    <h3>Python Programming</h3>
+                                    <p>Great Learning</p>
+                                    <span class="certificate-date">February 2023</span>
+                                </div>
+                                <div class="certificate-back">
+                                    <div class="certificate-details">
+                                        <h3>Python Programming</h3>
+                                        <p>Issuer: Great Learning</p>
+                                        <p>Date: February 2023</p>
+                                        <button class="view-certificate">View Certificate</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="certificate-card" data-certificate="Web Development for Beginners by learnCode.academy by Cursa" data-date="19th December 2022" data-image="https://res.cloudinary.com/dqdnibhz3/image/upload/v1747479824/WEB_DEVELOPMENT_CERTIFICATE_page-0001_rzgxul.jpg">
+                            <div class="certificate-inner">
+                                <div class="certificate-front">
+                                    <div class="certificate-icon"><i class="fas fa-code"></i></div>
+                                    <h3>Web Development for Beginners</h3>
+                                    <p>learnCode.academy by Cursa</p>
+                                    <span class="certificate-date">19th December 2022</span>
+                                </div>
+                                <div class="certificate-back">
+                                    <div class="certificate-details">
+                                        <h3>Web Development for Beginners</h3>
+                                        <p>Issuer: learnCode.academy by Cursa</p>
+                                        <p>Date: 19th December 2022</p>
+                                        <button class="view-certificate">View Certificate</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Certificate Modal -->
+                    <div id="certificate-modal" class="modal">
+                        <div class="modal-content">
+                            <span class="close-modal"><i class="fas fa-times"></i></span>
+                            <h2 id="modal-certificate-title"></h2>
+                            <div class="modal-certificate-image">
+                                <img id="modal-certificate-img" src="" alt="Certificate">
+                            </div>
+                            <div class="modal-certificate-details">
+                                <p id="modal-certificate-date"></p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Education Section - Completely Separate -->
+            <section id="education" class="section" style="display: none;" data-page="education">
+                <div class="section-content">
+                    <h2 class="section-title">Education</h2>
+                    <div class="education-timeline">
+                        <div class="education-item">
+                            <div class="education-dot"></div>
+                            <div class="education-content">
+                                <h3>Lovely Professional University</h3>
+                                <p class="degree">Master of Computer Applications</p>
+                                <p class="education-details">CGPA: 7.21</p>
+                                <div class="education-duration">August 2024 - Present</div>
+                                <div class="education-location">Punjab, India</div>
+                            </div>
+                        </div>
+                        
+                        <div class="education-item">
+                            <div class="education-dot"></div>
+                            <div class="education-content">
+                                <h3>Bhupendra Narayan Mandal University</h3>
+                                <p class="degree">Bachelor of Computer Applications</p>
+                                <p class="education-details">Percentage: 87%</p>
+                                <div class="education-duration">August 2020 - August 2023</div>
+                                <div class="education-location">Madhepura, Bihar</div>
+                            </div>
+                        </div>
+                        
+                        <div class="education-item">
+                            <div class="education-dot"></div>
+                            <div class="education-content">
+                                <h3>Oxford Public School</h3>
+                                <p class="degree">Intermediate</p>
+                                <p class="education-details">Percentage: 67.80%</p>
+                                <div class="education-duration">April 2019 - May 2020</div>
+                                <div class="education-location">Ranchi, Jharkhand</div>
+                            </div>
+                        </div>
+                        
+                        <div class="education-item">
+                            <div class="education-dot"></div>
+                            <div class="education-content">
+                                <h3>Eklavya Central School</h3>
+                                <p class="degree">Matriculation</p>
+                                <p class="education-details">Percentage: 93%</p>
+                                <div class="education-duration">April 2017 - March 2018</div>
+                                <div class="education-location">Saharsa, Bihar</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+        
+        <!-- Scroll to Top Button -->
+        <button id="scroll-to-top" title="Scroll to Top">
+            <i class="fas fa-arrow-up"></i>
+        </button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html> 
